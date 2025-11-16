@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "363936732842",
+    "project_id": "bmclumanog",
+    "storage_bucket": "bmclumanog.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:363936732842:android:d823a39fd3516b0a65e2d3",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjYVIBMbq5t6lS8Z9aN_dGxKZWO5Lj19I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
